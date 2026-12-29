@@ -39,9 +39,3 @@ The project uses Excel to organize, analyze, and visualize sales data through Pi
 ## Project Outcome
 
 Developed an Excel dashboard that transforms raw retail sales data into meaningful business insights. The dashboard helps understand sales performance, customer demographics, order distribution, and regional sales trends to support data-driven business decisions.
-
----
-
-**Project Type:** Data Analytics | Excel Dashboard  
-**Year:** 2022  
-**Created Using:** Microsoft Excel
